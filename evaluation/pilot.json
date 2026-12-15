@@ -1,0 +1,505 @@
+[
+  {
+    "id": "F01",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 3.52,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F02",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.42,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F03",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.72,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F04",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 1.72,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F05",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.94,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F06",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 14.8,
+    "outcome": "published_enhanced",
+    "budget": 3,
+    "verdicts": "P",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": true,
+        "scores": {
+          "improvement": 0.7,
+          "editAdherence": 0.9,
+          "preservation": 1,
+          "artifactFree": 0.9
+        },
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.45,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F08",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 23.9,
+    "outcome": "published_enhanced",
+    "budget": 3,
+    "verdicts": "FP",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": false,
+        "scores": {
+          "improvement": 0.4,
+          "editAdherence": 0.6,
+          "preservation": 0.5,
+          "artifactFree": 0.5
+        },
+        "confidence": 0.95
+      },
+      {
+        "iteration": 2,
+        "passed": true,
+        "scores": {
+          "improvement": 0.85,
+          "editAdherence": 0.9,
+          "preservation": 1,
+          "artifactFree": 0.95
+        },
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.67,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F10",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.98,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F11",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 28.6,
+    "outcome": "rejected",
+    "budget": 3,
+    "verdicts": "FFF",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": false,
+        "scores": {
+          "improvement": 0.4,
+          "editAdherence": 0.5,
+          "preservation": 1,
+          "artifactFree": 1
+        },
+        "confidence": 0.95
+      },
+      {
+        "iteration": 2,
+        "passed": false,
+        "scores": {
+          "improvement": 0.6,
+          "editAdherence": 0.7,
+          "preservation": 0.9,
+          "artifactFree": 0.85
+        },
+        "confidence": 0.95
+      },
+      {
+        "iteration": 3,
+        "passed": false,
+        "scores": {
+          "improvement": 0.1,
+          "editAdherence": 0.2,
+          "preservation": 0.95,
+          "artifactFree": 0.95
+        },
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "F12",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.57,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F13",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.66,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F14",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.46,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F15",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 15.1,
+    "outcome": "published_enhanced",
+    "budget": 3,
+    "verdicts": "P",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": true,
+        "scores": {
+          "improvement": 0.9,
+          "editAdherence": 1,
+          "preservation": 1,
+          "artifactFree": 0.95
+        },
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "id": "F16",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 1.64,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F17",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 29.4,
+    "outcome": "rejected",
+    "budget": 3,
+    "verdicts": "FFF",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": false,
+        "scores": {
+          "improvement": 0.2,
+          "editAdherence": 0.2,
+          "preservation": 1,
+          "artifactFree": 1
+        },
+        "confidence": 0.95
+      },
+      {
+        "iteration": 2,
+        "passed": false,
+        "scores": {
+          "improvement": 0.1,
+          "editAdherence": 0.2,
+          "preservation": 1,
+          "artifactFree": 1
+        },
+        "confidence": 1
+      },
+      {
+        "iteration": 3,
+        "passed": false,
+        "scores": {
+          "improvement": 0.2,
+          "editAdherence": 0.2,
+          "preservation": 1,
+          "artifactFree": 1
+        },
+        "confidence": 0.95
+      }
+    ]
+  },
+  {
+    "id": "F18",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.72,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F19",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.13,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F20",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.92,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F21",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 13.4,
+    "outcome": "published_enhanced",
+    "budget": 3,
+    "verdicts": "P",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": true,
+        "scores": {
+          "improvement": 1,
+          "editAdherence": 1,
+          "preservation": 1,
+          "artifactFree": 1
+        },
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "id": "F22",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 1.9,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F23",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.64,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F24",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.07,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F25",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.28,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F26",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 31.3,
+    "outcome": "published_enhanced",
+    "budget": 3,
+    "verdicts": "FFP",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": false,
+        "scores": {
+          "improvement": 0.8,
+          "editAdherence": 0.9,
+          "preservation": 0.85,
+          "artifactFree": 0.75
+        },
+        "confidence": 0.95
+      },
+      {
+        "iteration": 2,
+        "passed": false,
+        "scores": {
+          "improvement": 0.3,
+          "editAdherence": 0.4,
+          "preservation": 0.9,
+          "artifactFree": 0.9
+        },
+        "confidence": 0.95
+      },
+      {
+        "iteration": 3,
+        "passed": true,
+        "scores": {
+          "improvement": 0.9,
+          "editAdherence": 0.95,
+          "preservation": 1,
+          "artifactFree": 0.95
+        },
+        "confidence": 1
+      }
+    ]
+  },
+  {
+    "id": "F27",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.77,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F28",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.1,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F29",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "KEEP",
+    "seconds": 2.74,
+    "outcome": "published_original",
+    "budget": null,
+    "verdicts": "",
+    "enhancer": null,
+    "attempts": []
+  },
+  {
+    "id": "F30",
+    "model": "gemini-3.5-flash-lite",
+    "decision": "ENHANCE",
+    "seconds": 12.7,
+    "outcome": "published_enhanced",
+    "budget": 3,
+    "verdicts": "P",
+    "enhancer": "gemini-3.1-flash-lite-image",
+    "attempts": [
+      {
+        "iteration": 1,
+        "passed": true,
+        "scores": {
+          "improvement": 0.8,
+          "editAdherence": 0.9,
+          "preservation": 1,
+          "artifactFree": 0.95
+        },
+        "confidence": 0.95
+      }
+    ]
+  }
+]

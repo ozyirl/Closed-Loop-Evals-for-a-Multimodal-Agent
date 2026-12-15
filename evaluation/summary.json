@@ -1,0 +1,72 @@
+{
+  "submitted": 30,
+  "planned": 30,
+  "outcomes": {
+    "published_original": 22,
+    "published_enhanced": 6,
+    "held_for_review": 0,
+    "rejected": 2,
+    "error": 0
+  },
+  "published": {
+    "n": 28,
+    "total": 30,
+    "pct": 93.33
+  },
+  "keptWithoutGeneration": {
+    "n": 22,
+    "total": 30,
+    "pct": 73.33
+  },
+  "attempted": 8,
+  "judged": 8,
+  "totalAttempts": 15,
+  "acceptedAmongAttempted": {
+    "n": 6,
+    "total": 8,
+    "pct": 75
+  },
+  "passByK": [
+    {
+      "k": 1,
+      "n": 4,
+      "total": 8,
+      "pct": 50
+    },
+    {
+      "k": 2,
+      "n": 5,
+      "total": 8,
+      "pct": 62.5
+    },
+    {
+      "k": 3,
+      "n": 6,
+      "total": 8,
+      "pct": 75
+    }
+  ],
+  "liftPercentagePoints": 25,
+  "firstMissesRecovered": {
+    "n": 2,
+    "total": 4,
+    "pct": 50
+  },
+  "latencySeconds": {
+    "all": {
+      "n": 30,
+      "p50": 2.72,
+      "p95": 29.4
+    },
+    "original": {
+      "n": 22,
+      "p50": 2.57,
+      "p95": 2.98
+    },
+    "attempted": {
+      "n": 8,
+      "p50": 15.1,
+      "p95": 31.3
+    }
+  }
+}

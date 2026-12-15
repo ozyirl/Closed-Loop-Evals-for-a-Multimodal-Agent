@@ -1,0 +1,302 @@
+[
+  {
+    "id": "F01",
+    "source": "Foodish",
+    "dish": "biryani",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/biryani/biryani43.jpg",
+    "width": 1200,
+    "height": 1009,
+    "bytes": 878427,
+    "sha256": "32ff6da76ed3f08bdf10949da48ed5a231b4b4fedd2318b38579948e31823c58"
+  },
+  {
+    "id": "F02",
+    "source": "Food-101",
+    "dish": "ramen",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_32/1080589.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 63305,
+    "sha256": "6a7ce3df111b4b8d315f13b5c63660f249421fe2c139cbb7f4bf8cc2826445d5"
+  },
+  {
+    "id": "F03",
+    "source": "Food-101",
+    "dish": "sushi",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_6/603976.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 55447,
+    "sha256": "874c39a338a46e5ad7a5416f3329364f707e2ebb52b6b4613b396bd695e73f47"
+  },
+  {
+    "id": "F04",
+    "source": "Foodish",
+    "dish": "burger",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/burger/burger44.jpg",
+    "width": 500,
+    "height": 454,
+    "bytes": 32058,
+    "sha256": "3894f9f0cc941bd0d5ba6551a245a99c9f4ee28b4d1c4ec84ca0dfb6efbee852"
+  },
+  {
+    "id": "F05",
+    "source": "Food-101",
+    "dish": "fried_rice",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_14/3840615.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 53909,
+    "sha256": "12a9c78ff81d9727b7ad52b81d5bfd5207d9da7a55b98281ea7eb608b06bfd83"
+  },
+  {
+    "id": "F06",
+    "source": "Food-101",
+    "dish": "chicken_wings",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_14/208795.jpg",
+    "width": 512,
+    "height": 382,
+    "bytes": 47179,
+    "sha256": "efcd72d66d2e2cea138a30c038e100c73e189c06c1b36fbcb33fc3dd05e2e9a6"
+  },
+  {
+    "id": "F07",
+    "source": "Foodish",
+    "dish": "butter-chicken",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/butter-chicken/butter-chicken16.jpg",
+    "width": 1200,
+    "height": 1616,
+    "bytes": 97036,
+    "sha256": "2b5e1b125a8a60cc37cc65632489db604003cc6f5be970b72031ec13f436e98f"
+  },
+  {
+    "id": "F08",
+    "source": "Food-101",
+    "dish": "pancakes",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_21/1012952.jpg",
+    "width": 512,
+    "height": 306,
+    "bytes": 27311,
+    "sha256": "2abf052a7b92efb69c1e76e2c0448f4189cde2825f8f3d232005315b97da9fb4"
+  },
+  {
+    "id": "F09",
+    "source": "Food-101",
+    "dish": "french_fries",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_6/2154538.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 58707,
+    "sha256": "57821561d240e2000dff6ab41732ee824028f1dc9b1cea0d5eafc4f6ff06cfc3"
+  },
+  {
+    "id": "F10",
+    "source": "Foodish",
+    "dish": "dessert",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/dessert/dessert17.jpg",
+    "width": 1247,
+    "height": 1280,
+    "bytes": 563951,
+    "sha256": "68501121e790e1f62e01318bf0bc633b89a19570c5351009a67495531f4c4688"
+  },
+  {
+    "id": "F11",
+    "source": "Food-101",
+    "dish": "caesar_salad",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_6/137024.jpg",
+    "width": 384,
+    "height": 512,
+    "bytes": 43177,
+    "sha256": "0218dfa4301b1fc8f67bdc8a977ce208d16a50bf15c5225c2e3e8efc6da0148e"
+  },
+  {
+    "id": "F12",
+    "source": "Food-101",
+    "dish": "steak",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_3/1956040.jpg",
+    "width": 512,
+    "height": 393,
+    "bytes": 62165,
+    "sha256": "568373d57746aa162f4e5c9f4f2802e64785a7f5e84dc412cdd82154e8e23fe6"
+  },
+  {
+    "id": "F13",
+    "source": "Foodish",
+    "dish": "dosa",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/dosa/dosa53.jpg",
+    "width": 1280,
+    "height": 720,
+    "bytes": 161252,
+    "sha256": "101d0dc79d9f5e62449385dcc978ce7f7573c3c79e8db577d775bee87b9709e1"
+  },
+  {
+    "id": "F14",
+    "source": "Food-101",
+    "dish": "waffles",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_1/2571849.jpg",
+    "width": 512,
+    "height": 384,
+    "bytes": 83504,
+    "sha256": "9970233b8b42d2b74983ec9b86cd42ef166fb58d7f914e19620974e87987eef6"
+  },
+  {
+    "id": "F15",
+    "source": "Food-101",
+    "dish": "fish_and_chips",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_22/287722.jpg",
+    "width": 382,
+    "height": 512,
+    "bytes": 42981,
+    "sha256": "85e5b16d326b2fcc67f081ac774a19a1bd5884ecc097ba1b078d81812bc75229"
+  },
+  {
+    "id": "F16",
+    "source": "Foodish",
+    "dish": "idly",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/idly/idly42.jpg",
+    "width": 600,
+    "height": 800,
+    "bytes": 26146,
+    "sha256": "ae239aa927477f009d0383c848a4f72139fe33dc5e172074ff43e64bf8247267"
+  },
+  {
+    "id": "F17",
+    "source": "Food-101",
+    "dish": "tacos",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_20/1200047.jpg",
+    "width": 512,
+    "height": 384,
+    "bytes": 66884,
+    "sha256": "e73ef12abf17769f9b820617ea7e628a01f93289ff207cdc234824140b856670"
+  },
+  {
+    "id": "F18",
+    "source": "Food-101",
+    "dish": "eggs_benedict",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_0/2931525.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 59646,
+    "sha256": "e01c17c74a6ed24b4af78fdb898668ae26e0e3fe5b8a22a26e9f72741e063cea"
+  },
+  {
+    "id": "F19",
+    "source": "Foodish",
+    "dish": "pasta",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/pasta/pasta5.jpg",
+    "width": 1500,
+    "height": 1125,
+    "bytes": 196797,
+    "sha256": "1e27c200d40b1948cc0e8e5836f8557030c03e3a68a4b16c72326a13588888af"
+  },
+  {
+    "id": "F20",
+    "source": "Food-101",
+    "dish": "pho",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_15/3490.jpg",
+    "width": 512,
+    "height": 379,
+    "bytes": 82500,
+    "sha256": "16ffbaaaacd545dfc8da8351ae56daa31e3e1c4c080d91b4b89eee798b2b0bf4"
+  },
+  {
+    "id": "F21",
+    "source": "Food-101",
+    "dish": "dumplings",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_6/3241309.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 54517,
+    "sha256": "7ad5e74e4e88412edbff7d0a7584bef4bed1bcd40e54c9acae7e672b3b980137"
+  },
+  {
+    "id": "F22",
+    "source": "Foodish",
+    "dish": "pizza",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/pizza/pizza9.jpg",
+    "width": 1000,
+    "height": 665,
+    "bytes": 215793,
+    "sha256": "a47de97088070d076896ca42fa29bd73a6faec02aea0b86eebb643bb902e64f8"
+  },
+  {
+    "id": "F23",
+    "source": "Food-101",
+    "dish": "lobster_roll_sandwich",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_26/1975230.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 63735,
+    "sha256": "1c12567456e379fed3b43056bcbff28eae5cbb97cbd6714e65df3311a5b4e952"
+  },
+  {
+    "id": "F24",
+    "source": "Food-101",
+    "dish": "grilled_salmon",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_22/3663819.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 62974,
+    "sha256": "d355f649067f8a699976e6428e23f66b5a8ff34399806ae02d61ba4cfe3c7128"
+  },
+  {
+    "id": "F25",
+    "source": "Foodish",
+    "dish": "rice",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/rice/rice24.jpg",
+    "width": 1280,
+    "height": 720,
+    "bytes": 200567,
+    "sha256": "882349bf43513fc3e82e41cf467ee1b0ba81ed2bd7065c7de606a06b642f56c8"
+  },
+  {
+    "id": "F26",
+    "source": "Food-101",
+    "dish": "nachos",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_15/42294.jpg",
+    "width": 512,
+    "height": 384,
+    "bytes": 59280,
+    "sha256": "f0f0c246a3c9cd01e18d6fdb8851fe8913f265a524fc266732b218f677dd3236"
+  },
+  {
+    "id": "F27",
+    "source": "Food-101",
+    "dish": "macaroni_and_cheese",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_17/694141.jpg",
+    "width": 512,
+    "height": 384,
+    "bytes": 52943,
+    "sha256": "f8451ab795b4758fc806081cf369a5184f2dc6f51b77738e8b8129ac77e78460"
+  },
+  {
+    "id": "F28",
+    "source": "Foodish",
+    "dish": "samosa",
+    "url": "https://raw.githubusercontent.com/surhud004/Foodish/0a075f24b5095349ddc6022c399a85b1c6e1e19b/public/assets/images/samosa/samosa8.jpg",
+    "width": 1801,
+    "height": 1717,
+    "bytes": 273626,
+    "sha256": "a6720e3f2c640617a778fcaa9c7bd958537011974af1ddb32587fb58a4134a0d"
+  },
+  {
+    "id": "F29",
+    "source": "Food-101",
+    "dish": "chocolate_cake",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_21/3064293.jpg",
+    "width": 512,
+    "height": 512,
+    "bytes": 43697,
+    "sha256": "10c1598737af0cb35edd3170b3372379e98671e95bb14aab7536f7b0ea58a6e8"
+  },
+  {
+    "id": "F30",
+    "source": "Food-101",
+    "dish": "hot_dog",
+    "url": "https://huggingface.co/datasets/Voxel51/Food101/resolve/ca43fa0a4be79855e8210cd50f809d45ed379b27/data/data_33/138933.jpg",
+    "width": 382,
+    "height": 512,
+    "bytes": 36672,
+    "sha256": "bb7b561cd06bab20a3312588ec8977ab7bba4d87820c21cef662671eb4215b40"
+  }
+]
