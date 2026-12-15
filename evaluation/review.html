@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Food photo review</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #f6f6f1;
+      color: #192f27;
+      font:
+        16px/1.45 system-ui,
+        sans-serif;
+    }
+    main {
+      width: min(100% - 32px, 780px);
+      margin: clamp(16px, 4vh, 48px) auto;
+    }
+    header,
+    nav,
+    .actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    header {
+      font-size: 13px;
+      font-weight: 650;
+    }
+    header span {
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    progress {
+      width: 100%;
+      height: 6px;
+      accent-color: #237458;
+    }
+    h1 {
+      font-size: clamp(23px, 4vw, 32px);
+      letter-spacing: -0.035em;
+      line-height: 1.2;
+      margin: 18px 0 8px;
+    }
+    p {
+      margin: 6px 0 14px;
+      color: #55645e;
+      font-size: 15px;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: clamp(200px, 47vh, 520px);
+      object-fit: contain;
+      background: #e8eae3;
+      border-radius: 12px;
+    }
+    button {
+      font: inherit;
+      font-weight: 600;
+      color: inherit;
+      cursor: pointer;
+      background: white;
+      border: 1px solid #bcc8be;
+      border-radius: 10px;
+      padding: 11px 15px;
+    }
+    button:hover,
+    button[aria-pressed="true"] {
+      background: #dfece1;
+      border-color: #207757;
+    }
+    button:disabled {
+      cursor: default;
+      opacity: 0.45;
+    }
+    .actions {
+      margin: 14px 0;
+    }
+    .actions button {
+      flex: 1;
+      font-size: 18px;
+      padding: 14px 6px;
+    }
+    kbd {
+      font: 13px monospace;
+      border: 1px solid #abbdb5;
+      padding: 2px 5px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+    nav {
+      font-size: 14px;
+    }
+    nav button {
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+    #finish {
+      background: #145b44;
+      color: white;
+      border: none;
+      width: 100%;
+      margin-top: 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th,
+    td {
+      padding: 12px 5px;
+      border-bottom: 1px solid #cbd7cf;
+      text-align: right;
+    }
+    th:first-child {
+      text-align: left;
+    }
+    small {
+      display: block;
+      margin-top: 14px;
+      color: #52675c;
+    }
+    @media (max-width: 500px) {
+      main {
+        margin: 14px auto;
+      }
+      h1 {
+        font-size: 21px;
+        margin-top: 10px;
+      }
+      p {
+        font-size: 14px;
+        margin-bottom: 10px;
+      }
+      img {
+        height: clamp(180px, 43vh, 400px);
+      }
+      .actions {
+        margin: 10px 0;
+      }
+      .actions button {
+        padding: 10px 4px;
+      }
+      small {
+        font-size: 12px;
+      }
+    }
+    #status {
+      color: #9a3205;
+    }
+  </style>
+  <main>
+    <header><span>Food photo review</span><strong id="count"></strong></header>
+    <progress id="progress" value="0" max="30"></progress>
+    <section id="task" hidden>
+      <h1>Would you use this photo as it is?</h1>
+      <p>
+        Choose <b>Keep</b> if the dish is clear enough for a menu. Choose
+        <b>Enhance</b> if lighting, blur, framing, distracting clutter or color
+        needs a meaningful fix. Focus on photo quality.
+      </p>
+      <img id="photo" alt="Original food photo" />
+      <div class="actions">
+        <button id="keep" disabled>Keep <kbd>K</kbd></button
+        ><button id="enhance" disabled>Enhance <kbd>E</kbd></button>
+      </div>
+      <nav>
+        <button id="back">← Back</button><span id="index"></span
+        ><button id="next">Next →</button>
+      </nav>
+      <button id="finish" hidden>Finalize labels and compare routing</button>
+      <small id="hint"
+        >Your draft stays in this browser. Use Back to change a choice before
+        finalizing.</small
+      >
+    </section>
+    <div id="status" role="alert"></div>
+    <section id="report" hidden></section>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    let key = "food-review-08f72a71-v1";
+    let extended = false;
+    let answers = [],
+      position = 0,
+      busy = false,
+      ready = false;
+    function updateCount(n) {
+      $("progress").value = n;
+      $("count").textContent = n + " of " + answers.length + " labeled";
+    }
+    function draw() {
+      ready = false;
+      $("keep").disabled = $("enhance").disabled = true;
+      $("status").textContent = "";
+      $("photo").src = "/photo/" + position;
+      $("back").disabled = position === 0;
+      $("next").disabled = position === answers.length - 1;
+      $("index").textContent =
+        "Photo " + (position + 1) + " / " + answers.length;
+      for (const b of ["keep", "enhance"])
+        $(b).setAttribute(
+          "aria-pressed",
+          String(answers[position] === b.toUpperCase()),
+        );
+      const n = answers.filter(Boolean).length;
+      updateCount(n);
+      $("finish").hidden = n !== answers.length;
+      if (n === answers.length)
+        $("hint").textContent = extended
+          ? "Check your choices with Back, then finalize to save the two sets separately."
+          : "Finalizing saves your labels locally and locks the review before showing the results.";
+    }
+    $("photo").onload = () => {
+      ready = true;
+      $("keep").disabled = $("enhance").disabled = false;
+    };
+    $("photo").onerror = () => {
+      $("status").textContent = "Photo could not load. Reload before labeling.";
+    };
+    function choose(value) {
+      if (!ready || busy) return;
+      answers[position] = value;
+      localStorage.setItem(key, JSON.stringify(answers));
+      if (position < answers.length - 1) position++;
+      else if (answers.includes(null)) position = answers.indexOf(null);
+      draw();
+      if (!$("finish").hidden) $("finish").scrollIntoView({ block: "nearest" });
+    }
+    $("keep").onclick = () => choose("KEEP");
+    $("enhance").onclick = () => choose("ENHANCE");
+    $("back").onclick = () => {
+      if (position > 0 && !busy) {
+        position--;
+        draw();
+      }
+    };
+    $("next").onclick = () => {
+      if (position < answers.length - 1 && !busy) {
+        position++;
+        draw();
+      }
+    };
+    document.onkeydown = (e) => {
+      if (
+        e.ctrlKey ||
+        e.altKey ||
+        e.metaKey ||
+        e.repeat ||
+        $("task").hidden ||
+        busy
+      )
+        return;
+      const button = {
+        k: "keep",
+        e: "enhance",
+        arrowleft: "back",
+        arrowright: "next",
+      }[e.key.toLowerCase()];
+      if (button) {
+        e.preventDefault();
+        $(button).click();
+      }
+    };
+    function display(r) {
+      $("task").hidden = true;
+      $("report").hidden = false;
+      updateCount(answers.length);
+      if (r.saved) {
+        $("report").innerHTML =
+          "<h1>All " +
+          r.saved +
+          " photos labeled</h1><p>Saved development and test labels separately on this computer. Follow the benchmark guide to freeze predictions before scoring.</p>";
+        return;
+      }
+      const pct = (n) => (n == null ? "—" : (100 * n).toFixed(1) + "%");
+      const metrics = [
+        ["Accuracy", "accuracy"],
+        ["Precision", "precision"],
+        ["Recall", "recall"],
+        ["F1", "f1"],
+      ];
+      $("report").innerHTML =
+        "<h1>Routing accuracy changed by " +
+        (r.deltaPoints > 0 ? "+" : "") +
+        r.deltaPoints.toFixed(1) +
+        " percentage points</h1><p>" +
+        r.corrected +
+        " corrected · " +
+        r.regressed +
+        " new errors · 30 photos</p><table><tr><th>Metric</th><th>Original</th><th>Calibrated</th></tr>" +
+        metrics
+          .map(
+            ([name, k]) =>
+              "<tr><th>" +
+              name +
+              "</th><td>" +
+              pct(r.original[k]) +
+              "</td><td>" +
+              pct(r.calibrated[k]) +
+              "</td></tr>",
+          )
+          .join("") +
+        "<tr><th>Sent to edit</th><td>" +
+        r.original.enhance +
+        "</td><td>" +
+        r.calibrated.enhance +
+        "</td></tr></table><p>Each prediction used a rule selected on 24 other photos. Enhance is the positive class. This comparison replays decisions using saved scores. No new images were generated.</p>";
+    }
+    $("finish").onclick = async () => {
+      if (busy || answers.includes(null)) return;
+      busy = true;
+      $("finish").disabled = true;
+      try {
+        const res = await fetch("/finish", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(answers),
+        });
+        const data = await res.json();
+        if (!res.ok) throw Error(data);
+        display(data);
+        localStorage.removeItem(key);
+      } catch (e) {
+        $("status").textContent = e.message;
+        busy = false;
+        $("finish").disabled = false;
+      }
+    };
+    async function init() {
+      const { count, report, expanded } = await (await fetch("/review")).json();
+      extended = expanded;
+      $("progress").max = count;
+      if (extended) {
+        key = "food-review-3dfca3b9-v2";
+        $("finish").textContent = "Finalize 120 labels";
+        $("hint").textContent =
+          "Saved in this browser after each choice. Take a break anytime and resume here. Use Back to change a choice.";
+      }
+      answers = Array(count).fill(null);
+      if (report) return display(report);
+      const draft = JSON.parse(localStorage.getItem(key) || "null");
+      if (
+        Array.isArray(draft) &&
+        draft.length === count &&
+        draft.every((a) => [null, "KEEP", "ENHANCE"].includes(a))
+      )
+        answers = draft;
+      position = answers.indexOf(null);
+      if (position < 0) position = count - 1;
+      $("task").hidden = false;
+      draw();
+    }
+    init().catch((e) => ($("status").textContent = e.message));
+  </script>
+</html>
