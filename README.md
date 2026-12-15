@@ -90,6 +90,13 @@ These are starting values and still need calibrating against human labels.
 
 ## Evaluation
 
+The [150-photo benchmark](evaluation/benchmark/REPORT.md) compares six routing
+approaches against human labels. A classifier combining Gemini quality scores
+and Jev defect probabilities matched 51 of 60 held-out labels (85%), compared
+with 49 for Gemini alone. The [protocol](evaluation/benchmark/README.md)
+covers the split, paired retries and framing experiment. The combined model
+can log predictions alongside Jev without changing live routing.
+
 - **pass@k (pass-by-k).** The share of judged runs with an accepted candidate
   within the first `k` attempts, overall and per QA goal. A later failure does
   not erase an earlier pass. This is a cumulative observation of the retry loop,
